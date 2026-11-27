@@ -1,0 +1,24 @@
+
+# Dependências
+node_modules/
+
+# Variáveis e configurações privadas
+.env
+.env.*
+!.env.example
+
+# Ficheiros do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configurações locais do editor
+.vscode/
+
+# Ficheiros temporários
+*.log
+*.tmp
+
+# Ficheiros de compilação
+dist/
+build/
