@@ -1496,3 +1496,17 @@ select {
         gap: 14px;
     }
 }
+
+/* GALERIA DA DIVISÃO DE SEGURANÇA */
+
+.security-gallery {
+    background: var(--color-grey-light);
+}
+
+.work-gallery-note {
+    margin-top: 22px;
+    color: var(--color-grey);
+    font-size: 13px;
+    line-height: 1.6;
+    text-align: center;
+}
