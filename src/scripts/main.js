@@ -36,6 +36,20 @@ if (menuButton && mainNavigation) {
 const contactForm = document.querySelector("#contact-form");
 const whatsappButton = document.querySelector("#whatsapp-button");
 
+// ========================================
+// CONTACTOS TEMPORÁRIOS DA EMPRESA
+// ========================================
+
+// PRESTAÇÃO DE SERVIÇOS E ASSUNTO GERAL
+// Número temporário: substituir pelo WhatsApp oficial
+// da JSHS quando estiver disponível.
+const whatsappPrestacao = "244972081229";
+
+// DIVISÃO DE SEGURANÇA
+// Número temporário: substituir pelo WhatsApp oficial
+// da Divisão de Segurança quando estiver disponível.
+const whatsappSeguranca = "244952930248";
+
 if (contactForm && whatsappButton) {
   whatsappButton.addEventListener("click", () => {
     if (!contactForm.reportValidity()) {
@@ -48,7 +62,19 @@ if (contactForm && whatsappButton) {
     const division = document.querySelector("#division");
     const message = document.querySelector("#message").value.trim();
 
+    const divisionValue = division.value;
     const divisionName = division.options[division.selectedIndex].text;
+
+    // Seleccionar o número de WhatsApp conforme a área escolhida.
+    let whatsappNumber;
+
+    if (divisionValue === "prestacao" || divisionValue === "geral") {
+      whatsappNumber = whatsappPrestacao;
+    } else if (divisionValue === "seguranca") {
+      whatsappNumber = whatsappSeguranca;
+    } else {
+      return;
+    }
 
     const whatsappMessage = `
 NOVO PEDIDO DE CONTACTO
@@ -61,10 +87,13 @@ Telefone: ${phone || "Não informado"}
 
 Mensagem:
 ${message}
-        `;
+    `;
 
     const whatsappURL =
-      "https://wa.me/244932423070?text=" + encodeURIComponent(whatsappMessage);
+      "https://wa.me/" +
+      whatsappNumber +
+      "?text=" +
+      encodeURIComponent(whatsappMessage);
 
     window.open(whatsappURL, "_blank");
   });
