@@ -1,0 +1,8 @@
+
+User-agent: *
+Allow: /
+
+Disallow: /sucesso.html
+Disallow: /comunicados/modelo-comunicado.html
+
+Sitemap: https://jshs-servicos.netlify.app/sitemap.xml
