@@ -2105,19 +2105,16 @@ select {
     padding: 14px;
   }
 }
+/* CARTÕES DETALHADOS DAS PÁGINAS DAS DIVISÕES */
 
-/* ========================================
-   CARTÕES VISUAIS DE SERVIÇOS
-======================================== */
-
-.services-grid {
+.detailed-services {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 28px;
   align-items: stretch;
 }
 
-.service-card {
+.detailed-services .service-card {
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -2131,19 +2128,19 @@ select {
     box-shadow 0.3s ease;
 }
 
-.service-card:hover {
+.detailed-services .service-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
 }
 
-.service-image {
+.detailed-services .service-image {
   width: 100%;
   height: 220px;
   overflow: hidden;
   background: var(--color-grey-light);
 }
 
-.service-image img {
+.detailed-services .service-image img {
   display: block;
   width: 100%;
   height: 100%;
@@ -2151,63 +2148,61 @@ select {
   transition: transform 0.4s ease;
 }
 
-.service-card:hover .service-image img {
+.detailed-services .service-card:hover .service-image img {
   transform: scale(1.05);
 }
 
-.service-content {
+.detailed-services .service-content {
   display: flex;
   flex-direction: column;
   flex: 1;
   padding: 24px;
 }
 
-.service-content h3 {
+.detailed-services .service-content h3 {
   margin-bottom: 12px;
   color: var(--color-dark);
   font-size: 19px;
   line-height: 1.4;
 }
 
-.service-content p {
+.detailed-services .service-content p {
   margin-bottom: 0;
   color: var(--color-grey);
   font-size: 14px;
   line-height: 1.8;
 }
 
-/* TABLETS */
 @media (max-width: 900px) {
-  .services-grid {
+  .detailed-services {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
   }
 
-  .service-image {
+  .detailed-services .service-image {
     height: 200px;
   }
 }
 
-/* TELEMÓVEIS */
 @media (max-width: 600px) {
-  .services-grid {
+  .detailed-services {
     grid-template-columns: 1fr;
     gap: 20px;
   }
 
-  .service-image {
+  .detailed-services .service-image {
     height: 210px;
   }
 
-  .service-content {
+  .detailed-services .service-content {
     padding: 20px;
   }
 
-  .service-content h3 {
+  .detailed-services .service-content h3 {
     font-size: 18px;
   }
 
-  .service-content p {
+  .detailed-services .service-content p {
     font-size: 14px;
   }
 }
