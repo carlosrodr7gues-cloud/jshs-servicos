@@ -43,12 +43,12 @@ const whatsappButton = document.querySelector("#whatsapp-button");
 // PRESTAÇÃO DE SERVIÇOS E ASSUNTO GERAL
 // Número temporário: substituir pelo WhatsApp oficial
 // da JSHS quando estiver disponível.
-const whatsappPrestacao = "244972081229";
+const whatsappPrestacao = "244946636968";
 
 // DIVISÃO DE SEGURANÇA
 // Número temporário: substituir pelo WhatsApp oficial
 // da Divisão de Segurança quando estiver disponível.
-const whatsappSeguranca = "244952930248";
+const whatsappSeguranca = "244932423070";
 
 if (contactForm && whatsappButton) {
   whatsappButton.addEventListener("click", () => {
@@ -78,7 +78,7 @@ if (contactForm && whatsappButton) {
 
     const whatsappMessage = `
 NOVO PEDIDO DE CONTACTO
-JSHS SERVIÇOS, LDA.
+JSHS SERVIÇOS
 
 Nome: ${name}
 E-mail: ${email}

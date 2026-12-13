@@ -1,7 +1,7 @@
 
-# JSHS SERVIÇOS, LDA.
+# JSHS SERVIÇOS
 
-Site institucional demonstrativo da JSHS SERVIÇOS, LDA., empresa angolana com actividade nas áreas de prestação de serviços e segurança.
+Site institucional demonstrativo da JSHS SERVIÇOS, empresa angolana com actividade nas áreas de prestação de serviços e segurança.
 
 ## Objectivo
 
